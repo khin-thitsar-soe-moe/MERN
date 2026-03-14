@@ -1,0 +1,24 @@
+
+<div class="post-list">
+   <% if(posts.length){ %>
+    <% posts.forEach(post => { %>
+        <div class="post">
+        <div class="post-title"><%= post.title %></div>
+        <hr>
+
+        <div class="post-message"><%= post.message %></div>
+        <div class="">
+            <a href="/post/details/<%= post.id%>"><button class="btn-detail">View Detail</button></a>
+            <a href="/post/delete/<%= post.id %>"><button class="btn-detail" type="submit">Delete Post</button></a>
+        </div>
+        </div>
+        
+    <%    }); %>
+
+    <% }else{ %>
+        <div class="no-posts">No posts found.</div>
+    <% } %>
+    
+</div>
+
+    

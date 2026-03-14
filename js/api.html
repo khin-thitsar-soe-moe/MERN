@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+    //    let getData = async () => {
+    //     try {
+    //         let getProduct = await fetch('https://fakestoreapi.com/products/');
+    //         var products = await getProduct.json();
+    //     } catch (error) {
+    //         console.log('their is an error'+ error);
+            
+    //     }
+    //     console.log(products);
+        
+    //    }
+    //    getData();
+
+       function getApi() {
+        fetch('https://fakestoreapi.com/products/')
+        .then((res)=>res.json())
+        .then( (apiData) => {
+            console.log(apiData);    
+        })
+    }
+    getApi();
+    </script>
+</body>
+</html>

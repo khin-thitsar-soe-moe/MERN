@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DOM</title>
+</head>
+<body>
+    <p id = 'title'> Welcome</p>
+    <p class="title">Hello</p>
+    <p>Nice to meet you</p>
+
+    <input type="text" id="type" value="Name Here">
+
+    <script>
+        let title = document.getElementById('title');
+        // let title2 = document.getElementsByClassName('title');
+        // let title3 = document.querySelector('p.title');
+        title.innerHTML = "<h1> Hello </h1>";
+        console.log(title.innerText);
+        let textbox = document.getElementById('type');
+        textbox.value = 'Type Your Sir Name';
+        console.log(textbox.value);
+
+        
+        
+    </script>
+</body>
+</html>

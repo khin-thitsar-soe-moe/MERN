@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Light Mode Dark Mode</title>
+    <style>
+        .lightMode{
+            background-color: azure;
+            color : black;
+            
+        }
+        .darkMode{
+           
+            background-color : black; 
+            color: azure;       
+        }
+    </style>
+</head>
+<body>
+    <div class="lightMode" id = 'light'>
+        <h1 id="h1">This is light Mode</h1>
+        <p id="p">Light Mode</p>
+        <button id ="button"  >On</button>
+    </div>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js" integrity="sha512-v2CJ7UaYy4JwqLDIrZUI/4hqeoQieOmAZNXBeQyjo21dadnwR+8ZaIJVT8EE2iyI61OV8e6M8PP2/4hpQINQ/g==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+    <script>
+       let button = $('#button');
+       button.click(function () {
+        let header = $('#h1');
+        let para = $('#p');
+        let division = $('#light');
+        header.text('This is Dark Mode');
+        para.text('Dark Mode');
+        $('#button').html('off');
+        division.removeClass('lightMode').addClass('darkMode');
+        //header.addClass('darkMode')
+       })
+
+        
+    </script>
+</body>
+</html>

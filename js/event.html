@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Event</title>
+</head>
+<body>
+  name<input type="text" id="name"><br>
+  email<input type="text" id="email"><br>
+  address<input type="text" id="address"><br>
+  <button id="btn" onclick="sent()">Send</button>
+  <button id="delbtn" onclick="del()">Delete</button><br><br><br>
+  <button id = 'styleBtn' onmouseover="(clickMe(this))">Click Me</button>
+
+  <img style="width: 300px; height: 300px;" src="" alt="" id="img" >
+    <button onclick="show()">Show</button>
+  <script>
+   let name = document.getElementById('name');
+   let email = document.getElementById('email');
+   let address = document.getElementById('address');
+   let btn = document.getElementById('styleBtn');
+
+   function sent(){
+    name = name.value;
+    email = email.value;
+    address = address.value;
+    console.log( name , email , address )};
+    
+   function del(){
+        name.value = ""
+        email.value = ""
+        address.value = ""
+        
+        
+    };
+
+    function clickMe(btn){
+        btn.innerHTML= '<h1>Clicked</h1>';
+    }
+
+    function show(){
+        let link = document.getElementById('img');
+        link.src = "https://i.pinimg.com/474x/f4/2d/89/f42d89401962db1843f17e556064962c.jpg";
+    }
+    
+  </script>
+</body>
+
+</html>

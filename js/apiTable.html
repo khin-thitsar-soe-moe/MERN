@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Api Table</title>
+    <style>
+      table {
+        width: 100%;
+        border-collapse: collapse;
+      }
+      table,
+      th,
+      tr , td{
+        border: 1px solid black;
+      }
+      tr:nth-child(odd) {
+        background-color: burlywood;
+      }
+      tr,td{
+        padding: 10px;
+      }
+      th{
+        height: 50px;
+        background-color: black;
+        color : white
+      }
+
+      button{
+        background-color: aquamarine;
+        color : black;
+        height: 50px;
+        border: none;
+        margin-bottom: 100px;
+      }
+      
+    </style>
+  </head>
+  <body>
+    <!--<button onclick="dataFetch()">Click Here To Get Data</button>-->
+    <input type="text" id = "searchText" value="" onkeyup="find()">
+    <table id = 'table'>
+        
+        
+    </table>
+  </body>
+  <script src="apiData.js">
+
+  </script>
+</html>

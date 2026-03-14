@@ -1,0 +1,61 @@
+Form with React
+.....................
+import React ,{useRef} from 'react';
+import './App.css';
+
+function App() {
+  const name = useRef('');
+  const email = useRef('');
+  const message = useRef('');
+
+  const clickFunction =()=>{
+    const data = {
+      usr_name : name.current.value ,
+      usr_email : email.current.value ,
+      usr_message : message.current.value ,
+    }
+    name.current.value = ''
+    email.current.value = ''
+    message.current.value = ''
+
+    console.log(data);
+    
+  }
+
+  const changeRed = () =>{
+    name.current.style.border = '1px solid red'
+    email.current.style.border = '1px solid red'
+    message.current.style.border = '1px solid red'
+  }
+
+  const changeBlue = () =>{
+    name.current.style.border = '1px solid blue'
+    email.current.style.border = '1px solid blue'
+    message.current.style.border = '1px solid blue'
+  }
+
+  return (
+    <div className='container'>
+      <form>
+        <div className='from-group'>
+          <input type='text' ref={name} className='user-name' placeholder='Enter your name...'/>
+        </div>
+        <div className='from-group'>
+          <input type='text' ref={email} className='user-email' placeholder='Enter your email...'/>
+        </div>
+        <div className='from-group'>
+          <textarea ref={message} className='user-message' cols='30' rows='10' placeholder='Enter your message..'></textarea>
+        </div>
+        <div className='from-group'>
+          <button className='contact-btn' type="button" onClick={()=>clickFunction()}>Create</button>
+        </div>
+        <div className='from-group'>
+          <button className='contact-btn btn-red' type="button" onClick={()=>changeRed()}>Change Red</button>
+          <button className='contact-btn btn-blue' type="button" onClick={()=>changeBlue()}>Change Blue</button>
+        </div>
+      </form>
+    </div>
+  ); }
+
+export default App;
+...............................

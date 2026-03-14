@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>node</title>
+</head>
+<body>
+    <div id="nodeDiv"></div>
+    <button onclick="(show())">Show</button>
+    <script>
+        let nodeDiv = document.getElementById('nodeDiv');
+        let nodeElement = document.createElement('h1');
+        let nodeText = document.createTextNode('Welcome I appear');
+        nodeElement.appendChild(nodeText);
+        function show(){
+            nodeDiv.appendChild(nodeElement);
+        }
+    </script>
+</body>
+</html>

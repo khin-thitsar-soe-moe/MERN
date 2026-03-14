@@ -1,0 +1,120 @@
+body{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.nav{
+    background-color: black;
+    color: antiquewhite;
+    display: flex;
+    justify-content: space-between;
+}
+
+.nav .left{
+    margin: 15px;
+    margin-top: 30px;
+}
+
+.nav .right ul{
+    display: flex;
+}
+
+.nav .right ul a{
+    list-style-type: none;
+    text-decoration: none;
+}
+
+.nav .right ul li{
+    text-decoration: none;
+    list-style-type: none;
+    margin: 15px;
+    transition: 0.5s;
+}
+
+.nav .right ul li:hover{
+    color: brown;
+}
+
+/*##################################*/
+
+.post-list{
+    width: 100%;
+    display: flex;
+    flex-wrap: wrap;
+}
+.post-list .post{
+    width : 25%;
+    margin: 40px;
+    padding: 10px;
+    border: 1px solid blanchedalmond;
+    display: inline-block;
+    transition: 0.5s;
+}
+.post-list .post:hover{
+    background-color: rgb(211, 204, 204);
+}
+.post-list .post .post-title{
+    margin-top: 15px;
+}
+.post-list .post .post-description{
+    margin-top: 15px;
+}
+.post-list .post .post-message{
+    margin-top: 15px;
+}
+.btn-detail{
+    background-color: black;
+    border: none;
+    color: white;
+    padding: 10px 10px;
+    border-radius: 15px;
+    margin-top: 10px;
+    font-size: 10px;
+}
+
+/*--------------------------------*/
+
+.form-container{
+    padding: 30px;
+    margin: auto;
+    margin-top: 5%;
+    background-color: aqua;
+    width: 40%;
+    display:flex;
+    justify-content: center;
+    vertical-align: middle;
+    border-radius: 30px;
+}
+.form-container form{
+    border: none;
+    
+}
+.form-container form input{
+    border: none;
+    outline: none;
+    text-decoration: none;
+    
+}
+.form-container form textarea{
+    border: none;
+    outline: none;
+    text-decoration: none;
+}
+
+/* 888888888888888888888888888888*/
+
+.detail-page{
+    background-color: aquamarine;
+    padding: 20px;
+    width: 30%;
+}
+
+.detail-page span{
+    background-color: blueviolet;
+    display: inline-block;
+    width: 100%;
+    white-space: normal;       
+    word-break: break-word; 
+}
+

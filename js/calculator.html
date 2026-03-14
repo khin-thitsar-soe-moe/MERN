@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+        <input type="text" name="" id="inbox"value = "" onclick="calculate(this)"><br><br><br>
+        <button id = "btn" value="1">1</button>
+        <button id = "btn" value="2">2</button>
+        <button id = "btn" value="3">3</button><br><br>
+        <button id = "btn" value="4">4</button>
+        <button id = "btn" value="5">5</button>
+        <button id = "btn" value="6">6</button><br><br>
+        <button id = "btn" value="7">7</button>
+        <button id = "btn" value="8">8</button>
+        <button id = "btn" value="9">9</button><br><br>
+        <button id = "btn" value="0">0</button>
+        <button id = "btn" value="+">+</button>
+        <button id = "btn" value="-">-</button><br><br>
+        <button id = "btn" value="*">*</button>
+        <button id = "btn" value="/">/</button>
+        <button id = "btn" value="%">%</button><br><br><br>
+        <button id = "btn" value="=">calculate</button>
+
+   
+    <script>
+       // let formm = document.getElementById('form');
+        let btn = document.getElementById('btn');
+        let inbox = document.getElementById('inbox');
+        function onclick(element){
+            
+             inbox.value = btn.value;
+        }
+        console.log('');
+        
+        
+        
+    </script>
+</body>
+</html>

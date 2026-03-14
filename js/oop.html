@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OOP</title>
+</head>
+<body>
+    <script>
+       class student {
+        constructor(name , age , mark) {
+            this.name = name;
+            this.age = age;
+            this.mark = mark;
+        }
+
+         declare() {
+            if (this.mark<40) {
+                console.log(this.name + "your mark is" +this.mark+"." +"You are failed");
+                
+            }else{
+                console.log(this.name + "your mark is" +this.mark+"." +"You are Passed");
+            }
+        }
+
+        static studentAge(Obj){
+            console.log(Obj.name + 'you are' + Obj.age);
+            
+        }
+       }
+
+       class studentAdd extends student{
+            constructor (name , age , mark ,subject ){
+                super(name , age , mark)
+                this.subject = subject;
+            }
+
+             static subjectMark(sub){
+                console.log('you got '+sub.mark +' in' + sub.subject);
+                
+            }
+       }
+
+       let studentResult = new student('AungAung',23,20);
+       studentResult.declare();
+       student.studentAge(studentResult);
+
+       let studentExam = new studentAdd('Ni Ni' , 24 ,60 ,' Physic');
+       studentAdd.subjectMark(studentExam);
+       
+    </script>
+</body>
+</html>

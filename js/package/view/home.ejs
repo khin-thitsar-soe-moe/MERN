@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<%- include("./head.ejs") %>
+<body>
+    
+    <%- include("./nav.ejs") %>
+    <h1>This is Home Page</h1>
+    <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Accusantium iusto magni et? Accusamus reprehenderit earum, nemo placeat quis repudiandae dolorem consequuntur totam, quia iure excepturi? Velit ut ullam architecto sapiente.</p>
+
+    <% if(data.length>0){ %>
+        <% data.forEach(item => {%>
+            <h3><%= item.book %></h3>
+            <h3><%= item.tile %></h3>
+            <h3><%= item.page %></h3>
+            <hr>
+        <% }) %>
+    <% } %>
+
+ </body>
+</html>

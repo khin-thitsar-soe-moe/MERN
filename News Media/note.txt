@@ -1,0 +1,2 @@
+mongodb+srv://media123:media123@mediapj.emeffsp.mongodb.net/?appName=mediapj
+to={`${dataLink.previousPage?'/?page='+((page*1)-1):'/?page='+page}`}

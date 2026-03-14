@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JQuery</title>
+</head>
+<body>
+
+    <h1 id='head'>Hello</h1>
+    <p id ='para'>I'm Khin Thitsar Soe Moe</p>
+    <button id="hide">Hide</button>
+    <button id="show">Show</button>
+    <p id = 'p2'>This is shown message</p>
+
+    <input type="text" id ='usrInput'>
+    <button id="change">Change</button>
+    <p id = 'p3'>This is input box</p>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js" integrity="sha512-v2CJ7UaYy4JwqLDIrZUI/4hqeoQieOmAZNXBeQyjo21dadnwR+8ZaIJVT8EE2iyI61OV8e6M8PP2/4hpQINQ/g==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+    <script>
+        $(document).ready(function () {
+           let paragraph = $('#para');
+           let head = $('#head');
+           head.click(function () {
+            console.log('lonelay');
+            
+           }) 
+           paragraph.click(function () {
+            paragraph.text('My nn is lone lone')
+           }) 
+           let buton = $('#hide');
+           buton.click(function () {
+            $('#p2').hide();
+           }) ; 
+           
+           let buton2 = $('#show');
+           buton2.click(function () {
+            $('#p2').show();
+           }) ;
+
+           $('#change').click(function () {
+            $('#p3').html($('#usrInput').val())
+           })
+
+          $.ajax({
+            url : 'https://fakestoreapi.com/products',
+            type : 'get',
+            success : function (data) {
+                console.log(data);
+                
+            }
+          })
+        })
+
+        
+    </script>
+</body>
+</html>
